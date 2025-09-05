@@ -1,7 +1,5 @@
 import tkinter as tk
 import random
-
-# Constants
 DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
 TIME_SLOTS = ["4pm-5pm", "5pm-6pm", "6pm-7pm"]
 class StudyPlannerApp:
@@ -52,3 +50,4 @@ class StudyPlannerApp:
 root = tk.Tk()
 app = StudyPlannerApp(root)
 root.mainloop()
+
